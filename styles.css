@@ -1,0 +1,308 @@
+/* ===================== */
+/* Custom Properties */
+/* ===================== */
+:root {
+    --color-primario: #6d3b73;      /* ciruela */
+    --color-secundario: #9a6fb0;    /* lila medio */
+    --color-acento: #d8b4e2;        /* lavanda */
+    --color-fondo: #1f1b24;         /* fondo oscuro */
+    --color-superficie: #2c2235;    /* tarjetas */
+    --color-texto: #f4f4f4;
+    --color-texto-secundario: #d8d8d8;
+
+    --color-error: #ff6b81;
+    --color-exito: #4cd97b;
+
+    --espaciado: 1rem;
+    --borde-radius: 10px;
+}
+
+/* ===================== */
+/* Box Model */
+/* ===================== */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+/* ===================== */
+/* Estilos generales */
+/* ===================== */
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(
+        135deg,
+        #1f1b24,
+        #2b2333,
+        #3b2e46
+    );
+    margin: 0;
+    color: var(--color-texto);
+    min-height: 100vh;
+}
+
+/* ===================== */
+/* Header */
+/* ===================== */
+header {
+    background: linear-gradient(
+        90deg,
+        #4d2956,
+        #7a4b8a
+    );
+
+    color: white;
+    text-align: center;
+    padding: 1.5rem;
+}
+
+header h1 {
+    margin: 0;
+}
+
+/* ===================== */
+/* Navegación */
+/* ===================== */
+nav {
+    background-color: #2c2235;
+    padding: var(--espaciado);
+    border-bottom: 1px solid #5f4b70;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    margin: 0;
+    padding: 0;
+}
+
+nav a {
+    color: #f2dfff;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #d8b4e2;
+}
+
+/* ===================== */
+/* Contenedor principal */
+/* ===================== */
+.contenedor {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 75vh;
+    padding: 2rem;
+}
+
+/* ===================== */
+/* Tarjeta */
+/* ===================== */
+article {
+    background: var(--color-superficie);
+
+    width: 100%;
+    max-width: 450px;
+
+    padding: 2rem;
+
+    border-radius: var(--borde-radius);
+
+    box-shadow:
+        0 10px 30px rgba(0, 0, 0, 0.4);
+
+    border: 1px solid #5f4b70;
+}
+
+h2 {
+    text-align: center;
+    color: #e8cfff;
+    margin-bottom: 1.5rem;
+}
+
+/* ===================== */
+/* Campos */
+/* ===================== */
+.campo {
+    margin-bottom: 1.2rem;
+}
+
+label {
+    display: block;
+    margin-bottom: 0.4rem;
+    font-weight: 600;
+    color: var(--color-texto);
+}
+
+p {
+    margin-bottom: 0.5rem;
+}
+
+/* ===================== */
+/* Inputs */
+/* ===================== */
+input[type="text"],
+input[type="email"],
+input[type="number"],
+input[type="password"] {
+
+    width: 100%;
+
+    padding: 0.8rem;
+
+    border-radius: var(--borde-radius);
+
+    border: 1px solid #66507a;
+
+    background-color: #3a2f46;
+
+    color: white;
+
+    transition: 0.3s;
+}
+
+input::placeholder {
+    color: #bfb6c8;
+}
+
+input:focus {
+    outline: none;
+
+    border-color: #d8b4e2;
+
+    box-shadow:
+        0 0 8px rgba(216, 180, 226, 0.6);
+}
+
+/* ===================== */
+/* Radio y Checkbox */
+/* ===================== */
+.opciones {
+    display: flex;
+    gap: 1rem;
+}
+
+.opcion {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: var(--color-texto);
+}
+
+.opcion input {
+    margin: 0;
+}
+
+/* ===================== */
+/* Botón */
+/* ===================== */
+button {
+    width: 100%;
+
+    background: linear-gradient(
+        90deg,
+        #7a4b8a,
+        #b27ac9
+    );
+
+    color: white;
+
+    padding: 0.9rem;
+
+    border: none;
+
+    border-radius: var(--borde-radius);
+
+    cursor: pointer;
+
+    font-size: 1rem;
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.03);
+
+    background: linear-gradient(
+        90deg,
+        #8f5ca1,
+        #c58de0
+    );
+}
+
+/* ===================== */
+/* Validaciones */
+/* ===================== */
+.error {
+    display: block;
+    margin-top: 0.3rem;
+
+    color: var(--color-error);
+
+    font-size: 0.85rem;
+}
+
+input.error-input {
+    border: 2px solid var(--color-error);
+}
+
+input.success {
+    border: 2px solid var(--color-exito);
+}
+
+/* ===================== */
+/* Mensaje éxito */
+/* ===================== */
+#mensaje-exito {
+    text-align: center;
+    padding: 1rem;
+}
+
+#mensaje-exito h3 {
+    color: #7dffb3;
+    margin-bottom: 0.5rem;
+}
+
+#mensaje-exito p {
+    color: var(--color-texto-secundario);
+}
+
+/* ===================== */
+/* Footer */
+/* ===================== */
+footer {
+    background: linear-gradient(
+        90deg,
+        #4d2956,
+        #7a4b8a
+    );
+
+    color: white;
+    text-align: center;
+    padding: 1rem;
+}
+
+footer p {
+    margin: 0;
+}
+
+/* ===================== */
+/* Responsive */
+/* ===================== */
+@media (min-width: 768px) {
+
+    article {
+        max-width: 550px;
+    }
+
+    nav ul {
+        gap: 3rem;
+    }
+}

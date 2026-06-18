@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro de Usuario</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>Plataforma Web</h1>
+    </header>
+
+    <!-- Navegación -->
+    <nav>
+        <ul>
+            <li><a href="#">Inicio</a></li>
+            <li><a href="#">Registro</a></li>
+            <li><a href="#">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <!-- Contenido principal -->
+    <main>
+        <section class="contenedor">
+
+            <article>
+
+                <h2>Crear Cuenta</h2>
+
+                <form id="formulario" action="#" method="POST" novalidate>
+
+                    <!-- Nombre -->
+                    <div class="campo">
+                        <label for="nombre">Nombre</label>
+                        <input type="text" id="nombre" name="nombre">
+
+                        <small class="error" id="error-nombre"></small>
+                    </div>
+
+                    <!-- Email -->
+                    <div class="campo">
+                        <label for="email">Correo electrónico</label>
+
+                        <input type="email" id="email" name="email">
+
+                        <small class="error" id="error-email"></small>
+                    </div>
+
+                    <!-- Edad -->
+                    <div class="campo">
+                        <label for="edad">Edad</label>
+
+                        <input type="number" id="edad" name="edad">
+
+                        <small class="error" id="error-edad"></small>
+                    </div>
+
+                    <!-- Contraseña -->
+                    <div class="campo">
+                        <label for="password">Contraseña</label>
+
+                        <input
+                            type="password"
+                            id="password"
+                            name="password"
+                            maxlength="10"
+                        >
+
+                        <small class="error" id="error-password"></small>
+                    </div>
+
+                    <!-- Género -->
+                    <div class="campo">
+
+                        <p>Género</p>
+
+                        <div class="opciones">
+
+                            <label class="opcion">
+                                <input
+                                    type="radio"
+                                    name="genero"
+                                    value="masculino"
+                                >
+                                <span>Masculino</span>
+                            </label>
+
+                            <label class="opcion">
+                                <input
+                                    type="radio"
+                                    name="genero"
+                                    value="femenino"
+                                >
+                                <span>Femenino</span>
+                            </label>
+
+                        </div>
+
+                        <small class="error" id="error-genero"></small>
+
+                    </div>
+
+                    <!-- Términos -->
+                    <div class="campo">
+
+                        <label class="opcion">
+
+                            <input
+                                type="checkbox"
+                                id="terminos"
+                            >
+
+                            <span>
+                                Acepto los términos y condiciones
+                            </span>
+
+                        </label>
+
+                        <small class="error" id="error-terminos"></small>
+
+                    </div>
+
+                    <!-- Botón -->
+                    <button type="submit">
+                        Registrarse
+                    </button>
+
+                </form>
+
+                <!-- Mensaje de éxito -->
+
+                <div id="mensaje-exito" style="display:none;">
+
+                    <h3>Registro exitoso 🎉</h3>
+
+                    <p>
+                        Los datos fueron enviados correctamente.
+                    </p>
+
+                </div>
+
+            </article>
+
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Plataforma Web</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
